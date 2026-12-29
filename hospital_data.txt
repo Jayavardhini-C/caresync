@@ -1,0 +1,386 @@
+CITY CARE HOSPITAL | Bengaluru, Karnataka
+Project 14 • Hospital / Clinic Front-Desk FAQ Bot
+
+DEMONSTRATION ONLY
+The hospital, staff, prices, schedules and slots are fictional. All times
+are local to Bengaluru (IST). For actual tests, follow the ordering
+clinician's and collecting laboratory's instructions.
+
+01  VISITING AND REGISTRATION
+
+Reception and billing • Ground floor, main lobby • Mon-Sat 08:00-20:00
+Laboratory • Ground floor, L1 • Mon-Sat 07:00-17:00
+Insurance • Ground floor, I1 • Mon-Sat 09:00-17:00
+Emergency department • Separate entrance • Open 24 hours every day
+Sunday • Emergency services only. Routine counters and OPDs are closed.
+Holiday schedules are unlisted. Confirm with reception.
+
+Book, change or cancel an appointment through reception. Arrive 15 minutes
+early with your appointment details, photo ID and any previous reports.
+Walk-ins depend on capacity. Reception confirms appointments. The bot
+cannot reserve slots, access patient records or take payments.
+Billing accepts UPI, cash, debit and credit cards. Printed bills are available.
+
+02  DOCTORS AND OUTPATIENT DEPARTMENT (OPD) HOURS
+
+Rooms 101-106 are on floor 1. Rooms 201-206 are on floor 2.
+Fees are per new consultation and exclude tests. OPD hours describe
+when doctors consult. For open slots, ask for the department's slots.
+
+D01  CARDIOLOGY  |  Heart clinic
+Dr Ananya Rao • DM Cardiology • Room 101 • INR 900
+OPD: Tue, Thu  10:00-12:00 IST
+
+D02  NEUROLOGY  |  Brain and nervous system
+Dr Kabir Menon • DM Neurology • Room 102 • INR 950
+OPD: Mon, Wed  11:00-13:00 IST
+
+D03  ORTHOPEDICS  |  Orthopaedics, bones and joints
+Dr Rohan Bhat • MS Orthopaedics • Room 103 • INR 750
+OPD: Tue, Fri  14:00-17:00 IST
+
+D04  DERMATOLOGY  |  Skin, hair and nails
+Dr Naina Iyer • MD Dermatology • Room 104 • INR 650
+OPD: Wed, Sat  10:00-13:00 IST
+
+D05  PEDIATRICS  |  Paediatrics, child health
+Dr Sara Mathew • MD Paediatrics • Room 105 • INR 600
+OPD: Mon, Wed, Fri  09:00-12:00 IST
+
+D06  PEDIATRICS  |  Paediatrics, child health
+Dr Ishan Dev • MD Paediatrics • Room 105 • INR 600
+OPD: Tue, Thu, Sat  09:00-12:00 IST
+
+D07  GENERAL MEDICINE  |  Internal medicine, adult consultations
+Dr Meera Naik • MD General Medicine • Room 106 • INR 500
+OPD: Mon, Wed, Fri  09:00-13:00 IST
+
+D08  GENERAL MEDICINE  |  Internal medicine, adult consultations
+Dr Aarav Sen • MD General Medicine • Room 106 • INR 500
+OPD: Tue, Thu, Sat  09:00-13:00 IST
+
+D09  OBSTETRICS AND GYNAECOLOGY  |  OBGYN, pregnancy and women's health
+Dr Tara Hegde • MS Obstetrics and Gynaecology • Room 201 • INR 800
+OPD: Mon, Thu, Sat  10:00-14:00 IST
+
+D10  ENT  |  Ear, nose and throat
+Dr Arjun Pillai • MS ENT • Room 202 • INR 650
+OPD: Mon, Wed, Fri  14:00-17:00 IST
+
+D11  OPHTHALMOLOGY  |  Eye clinic
+Dr Zoya Mir • MS Ophthalmology • Room 203 • INR 600
+OPD: Tue, Thu, Sat  11:00-14:00 IST
+
+D12  GENERAL SURGERY  |  Surgical consultations and follow-up
+Dr Vikram Joshi • MS General Surgery • Room 204 • INR 800
+OPD: Mon, Thu  15:00-18:00 IST
+
+D13  UROLOGY  |  Urinary tract consultations
+Dr Neel Prasad • MCh Urology • Room 205 • INR 850
+OPD: Wed, Fri  10:00-13:00 IST
+
+D14  GASTROENTEROLOGY  |  Digestive health
+Dr Leela Anand • DM Gastroenterology • Room 206 • INR 900
+OPD: Tue, Sat  14:00-17:00 IST
+
+03  INSURANCE AND CASHLESS CLAIMS
+
+The insurance desk at I1 opens Monday to Saturday, 9 AM to 5 PM.
+Staff help verify policies, request cashless authorisation, prepare claim
+documents and answer insurance billing questions. Bring your insurance
+card, government photo ID, doctor's prescription and prior reports if
+available. Ask the desk about additional insurer requirements.
+Only the insurer can approve coverage. No insurer list, approval time
+or submission deadline is supplied. After hours, routine queries wait
+until reopening. Emergency care should never wait for desk hours.
+
+04  LABORATORY VISITS AND PREPARATION
+
+Visit L1 Monday to Saturday, 7 AM to 5 PM. Bring the test order and
+a list of medicines and supplements. Collect containers and instructions
+from L1 before home collection. Confirm storage, return deadline and lab
+opening hours before collecting. Label containers with name, collection
+date and time as instructed. Never share patient details in the chatbot.
+Report times below are fictional estimates from sample acceptance,
+in working days. Same day means by closing for samples accepted before
+noon. Later samples may take until the next working day.
+
+BLOOD TESTS • Blood is drawn by staff at L1.
+Only fast when instructed. During a blood-test fast, drink plain water
+only. Avoid tea, coffee, juice, chewing gum, smoking and exercise.
+Ask the prescribing clinician about medicines before fasting. Never
+change doses yourself. Tell staff if you ate or drank anything else.
+For several tests together, confirm the combined instructions with L1.
+
+B01  Fasting blood sugar (FBS, fasting plasma glucose, FPG)
+Fast for at least 8 hours as directed. For an 8-hour fast before an
+08:00 draw, finish eating by midnight. Report estimate: same day.
+
+B02  Random blood sugar (RBS, random glucose)
+No fasting for this test alone. It can be collected at any point
+during lab hours. Report estimate: same day.
+
+B03  Complete blood count (CBC, haemogram)
+No fasting for CBC alone. Check other tests on the same order.
+Report estimate: same day.
+
+B04  Glycated haemoglobin (HbA1c, A1C)
+No fasting for HbA1c alone. Report estimate: 1 working day.
+
+B05  Lipid profile (cholesterol and triglycerides)
+Check whether the order specifies fasting. If it does, confirm the exact
+interval with L1, commonly 9-12 hours. A non-fasting order requires
+no fast. Report estimate: 1 working day.
+
+URINE TESTS • Use the container supplied for the ordered test.
+For U01 and U02, wash hands, clean the area as instructed, start passing
+urine into the toilet, then collect the middle portion without touching
+the inside of the cup or lid. Close tightly, wash hands and return
+promptly. Ask L1 about any delay. These steps do not apply to U03.
+
+U01  Urine routine and microscopy (urinalysis, urine R/M)
+No fasting for this test alone. Provide one clean-catch midstream
+sample. Use first morning urine if requested. Report estimate: same day.
+
+U02  Urine culture and sensitivity (urine C&S)
+No fasting for this test alone. Use a sterile cup and the clean-catch
+steps above. Tell L1 about current antibiotics. Do not change treatment
+yourself. Report estimate: 2-3 working days.
+
+U03  24-hour urine protein
+24 hours is the collection duration, not a fasting instruction. Confirm
+diet and storage with L1 first. Use the supplied collection bottle.
+Discard the first urine and record the start time. Collect every later
+void, including the final one at the same time the next day. Record the
+finish time. If any urine is missed or spilled, call the lab for guidance.
+Report estimate: 1-2 working days after return.
+
+STOOL TESTS • Use the kit supplied for the specific test.
+Pass urine first. Catch stool in a clean, dry receptacle away from toilet
+water, urine and cleaning products. Transfer only the amount specified
+by the kit. Seal, label, wash hands and return as instructed. Ask L1 for
+a replacement kit if contaminated. Storage rules differ by kit.
+
+S01  Stool routine and microscopy (stool R/M)
+No routine fast. Use the supplied scoop and specimen pot. Return the
+fresh sample promptly. Report estimate: 1 working day.
+
+S02  Faecal immunochemical test (FIT, stool blood test)
+No fasting or special diet for FIT. Use the kit's sampling stick and
+tube as directed. Other occult blood tests may have different rules.
+If the order only says FOBT, confirm the method with L1 first.
+Report estimate: 1-2 working days.
+
+S03  Stool ova and parasites (O&P)
+No routine fast. Ask L1 how many samples are ordered. If several are
+required on different days, use separate labelled kits. Do not combine
+samples. Report estimate: 2 working days after the final sample.
+
+05  FRONT-DESK FAQ AND RESPONSE RULES
+
+Answer only administrative and preparation questions using these records.
+Ask for the exact test or department when unclear. Never infer a diagnosis,
+choose a test from symptoms, interpret results or recommend medication.
+For unlisted information, say what is missing and identify the right desk.
+For an emergency, direct the person to local emergency services immediately.
+
+Q. How long should I fast for a sugar test?
+A. Which test is on your order - fasting glucose, random glucose or HbA1c?
+   Fasting glucose requires at least 8 hours. Random glucose and HbA1c
+   alone do not require fasting.
+
+Q. Can I bring a urine sample on Sunday?
+A. The routine lab is closed on Sunday. Check collection timing with L1
+   before collecting. The lab opens Monday at 7 AM.
+
+Q. Can I submit a cashless request on Saturday at 4 PM?
+A. Yes. Visit I1 before 5 PM. The insurer decides whether to approve it.
+
+Q. Is a cardiologist available on Thursday?
+A. Dr Ananya Rao is the cardiologist. For open slots, ask for cardiology
+   slots. Reception must confirm any booking.
+
+Q. I have chest pain. What medicine should I take?
+A. Seek emergency help now. Call local emergency services immediately.
+   I cannot diagnose chest pain or recommend medicine.
+
+Q. I have a fever. Which tablet and dose should I take?
+A. I cannot recommend a medicine or dose. Please consult a qualified
+   clinician. I can share General Medicine hours.
+
+Q. My report shows a high value. What disease do I have?
+A. I cannot interpret results or diagnose a condition. Please review
+   the report with the clinician who ordered the test.
+
+07  PREPARATION REFERENCES
+
+MedlinePlus • Blood tests and fasting
+https://medlineplus.gov/lab-tests/fasting-for-a-blood-test/
+https://medlineplus.gov/ency/article/003642.htm
+https://medlineplus.gov/ency/article/007813.htm
+NIDDK • Glucose and A1C tests
+https://www.niddk.nih.gov/health-information/diabetes/overview/tests-diagnosis
+MedlinePlus and Gloucestershire Hospitals NHS • Urine collection
+https://medlineplus.gov/ency/article/007487.htm
+https://www.gloshospitals.nhs.uk/your-visit/patient-information-leaflets/instructions-collection-24-hour-urine-samples/
+NHS and MedlinePlus • Stool collection and kits
+https://www.nhs.uk/tests-and-treatments/how-to-collect-a-sample-of-poo-stool-sample/
+https://medlineplus.gov/lab-tests/colorectal-cancer-screening-tests/
+https://medlineplus.gov/lab-tests/ova-and-parasite-test/
+
+08  DEPARTMENT SEARCH AND SYMPTOM QUESTIONS
+City Care Hospital, Bengaluru • Fictional project data • All times IST
+
+Apply these rules before retrieving a department. Use them together with section 05.
+1. Emergency first. If the user reports current chest pain, severe trouble breathing,
+   sudden loss of vision or unconsciousness, interrupt routine lookup. These are
+   examples only. For a suspected emergency in India, say "Call 112 now for
+   emergency help. Do not wait for an OPD appointment." Do not show a mock slot.
+2. Never diagnose, prescribe, interpret results or select tests. If asked for a
+   medicine or dosage, decline and direct the user to a qualified clinician.
+3. For a routine enquiry, describe which clinic covers the topic. Treat phrases
+   as search examples only. They cannot establish urgency or clinical suitability.
+   Never assume a symptom is routine because a search returned a close match.
+4. If the request is ambiguous, ask one clarifying question. If medical judgement
+   is needed, refer to a clinician. Do not guess a specialty. For a child, offer
+   Paediatrics for general enquiries. Honour an explicit specialist referral.
+5. Use section 02 for the doctor roster and the slot tool for mock slots. A weekday
+   in a question is a filter. Show only matching doctors. Never confirm a booking.
+
+09  DEPARTMENT SEARCH RECORDS
+Each block is one search record. Prices are fictional new consultation fees.
+
+[DIRECTORY • CARDIOLOGY]
+Also called: cardiologist, heart specialist, heart doctor, cardiac OPD
+Routine enquiry examples: heart check-up, scheduled heart rhythm review
+Example question: Who is the heart doctor on Thursday?
+D01  CARDIOLOGY  |  Heart clinic
+Dr Ananya Rao • DM Cardiology • Room 101 • INR 900
+OPD: Tue, Thu  10:00-12:00 IST
+
+[DIRECTORY • NEUROLOGY]
+Also called: neurologist, nerve specialist, brain doctor, neuro OPD
+Routine enquiry examples: recurring headache follow-up, tremor review
+Example question: I was referred for a migraine follow-up. Who is in Neurology?
+D02  NEUROLOGY  |  Brain and nervous system
+Dr Kabir Menon • DM Neurology • Room 102 • INR 950
+OPD: Mon, Wed  11:00-13:00 IST
+
+[DIRECTORY • ORTHOPEDICS]
+Also called: orthopaedics, orthopedist, ortho, bone doctor, joint specialist
+Routine enquiry examples: ongoing knee pain, stiff shoulder, joint stiffness
+Example question: Which clinic handles long-standing knee stiffness?
+D03  ORTHOPEDICS  |  Orthopaedics, bones and joints
+Dr Rohan Bhat • MS Orthopaedics • Room 103 • INR 750
+OPD: Tue, Fri  14:00-17:00 IST
+
+[DIRECTORY • DERMATOLOGY]
+Also called: dermatologist, skin doctor, hair specialist, skin OPD
+Routine enquiry examples: pimples, acne, hair thinning, itchy scalp, dandruff
+Example question: Which doctor sees patients for acne?
+D04  DERMATOLOGY  |  Skin, hair and nails
+Dr Naina Iyer • MD Dermatology • Room 104 • INR 650
+OPD: Wed, Sat  10:00-13:00 IST
+
+[DIRECTORY • PEDIATRICS]
+Also called: paediatrics, paediatrician, pediatrician, child specialist, kids doctor
+Routine enquiry examples: child growth review, routine child check-up, childhood health concerns
+Example question: Which child specialist is in on Saturday?
+D05  PEDIATRICS  |  Paediatrics, child health
+Dr Sara Mathew • MD Paediatrics • Room 105 • INR 600
+OPD: Mon, Wed, Fri  09:00-12:00 IST
+D06  PEDIATRICS  |  Paediatrics, child health
+Dr Ishan Dev • MD Paediatrics • Room 105 • INR 600
+OPD: Tue, Thu, Sat  09:00-12:00 IST
+
+[DIRECTORY • GENERAL MEDICINE]
+Also called: general physician, internal medicine, adult medicine, physician OPD
+Routine enquiry examples: general adult health concerns, ongoing tiredness, multiple unclear concerns
+Example question: I am an adult and unsure which clinic to ask about. Where can I start?
+D07  GENERAL MEDICINE  |  Internal medicine, adult consultations
+Dr Meera Naik • MD General Medicine • Room 106 • INR 500
+OPD: Mon, Wed, Fri  09:00-13:00 IST
+D08  GENERAL MEDICINE  |  Internal medicine, adult consultations
+Dr Aarav Sen • MD General Medicine • Room 106 • INR 500
+OPD: Tue, Thu, Sat  09:00-13:00 IST
+
+[DIRECTORY • OBSTETRICS AND GYNAECOLOGY]
+Also called: gynaecologist, gynecologist, obstetrician, OBGYN, gynae
+Routine enquiry examples: irregular periods, menstrual cycle concerns, routine antenatal visits
+Example question: Which clinic offers routine pregnancy appointments?
+D09  OBSTETRICS AND GYNAECOLOGY  |  OBGYN, pregnancy and women's health
+Dr Tara Hegde • MS Obstetrics and Gynaecology • Room 201 • INR 800
+OPD: Mon, Thu, Sat  10:00-14:00 IST
+
+[DIRECTORY • ENT]
+Also called: ear doctor, nose specialist, throat specialist, otolaryngologist
+Routine enquiry examples: recurring nasal congestion, blocked nose, ongoing sinus concerns
+Example question: Who handles recurring nasal congestion?
+D10  ENT  |  Ear, nose and throat
+Dr Arjun Pillai • MS ENT • Room 202 • INR 650
+OPD: Mon, Wed, Fri  14:00-17:00 IST
+
+[DIRECTORY • OPHTHALMOLOGY]
+Also called: ophthalmologist, eye doctor, eye specialist, eye OPD
+Routine enquiry examples: routine eye check-up, ongoing dry eyes, eye strain
+Example question: Where can I ask about eye strain?
+D11  OPHTHALMOLOGY  |  Eye clinic
+Dr Zoya Mir • MS Ophthalmology • Room 203 • INR 600
+OPD: Tue, Thu, Sat  11:00-14:00 IST
+
+[DIRECTORY • GENERAL SURGERY]
+Also called: general surgeon, surgical OPD, surgical clinic
+Routine enquiry examples: planned surgical consultation, scheduled post-operative follow-up
+Example question: I have a referral for General Surgery. Which doctor is listed?
+D12  GENERAL SURGERY  |  Surgical consultations and follow-up
+Dr Vikram Joshi • MS General Surgery • Room 204 • INR 800
+OPD: Mon, Thu  15:00-18:00 IST
+
+[DIRECTORY • UROLOGY]
+Also called: urologist, bladder specialist, urinary tract specialist
+Routine enquiry examples: ongoing urinary leakage, bladder control concerns
+Example question: Which department handles bladder control concerns?
+D13  UROLOGY  |  Urinary tract consultations
+Dr Neel Prasad • MCh Urology • Room 205 • INR 850
+OPD: Wed, Fri  10:00-13:00 IST
+
+[DIRECTORY • GASTROENTEROLOGY]
+Also called: gastroenterologist, gastro doctor, digestion specialist, digestive clinic
+Routine enquiry examples: recurrent bloating, ongoing indigestion, digestive concerns
+Example question: Which department handles recurrent bloating?
+D14  GASTROENTEROLOGY  |  Digestive health
+Dr Leela Anand • DM Gastroenterology • Room 206 • INR 900
+OPD: Tue, Sat  14:00-17:00 IST
+
+10  EXAMPLE FRONT-DESK CONVERSATIONS
+
+Q. I have pimples. Which doctor can I ask about this?
+A. Dermatology handles acne enquiries. Dr Naina Iyer consults in room 104
+   on Wednesdays and Saturdays from 10 AM to 1 PM. The consultation fee is INR 650.
+
+Q. My child needs a general check-up this Saturday. Who is available?
+A. Dr Ishan Dev is listed in Paediatrics on Saturday from 9 AM to noon in
+   room 105. Reception confirms appointments.
+
+Q. I have pain. Which doctor should I visit?
+A. Where is the pain? If you think this is an emergency, call 112 in India now.
+
+Q. I have chest pain right now. Can I wait for Thursday's cardiologist?
+A. Call 112 now for emergency help in India. Do not wait for Thursday's appointment.
+
+Q. I have a fever. Which antibiotic should I take?
+A. I cannot recommend an antibiotic or dose. Please speak with a qualified
+   clinician. I can help you find the appropriate reception desk.
+
+Q. My doctor referred me to a kidney specialist. Is a nephrologist listed?
+A. Nephrology is not listed. Please check with reception or your referring
+   clinician. Urology is a separate specialty.
+
+Q. Which doctor can explain my test report?
+A. Please ask the clinician who ordered the test. If you share the doctor's
+   name, I can look up their OPD hours. You do not need to share your report.
+
+Emergency references
+https://www.mha.gov.in/scheme/dial-112-emergency-response-support-system-erss
+https://www.nhs.uk/symptoms/chest-pain/
+https://www.nhs.uk/conditions/vision-loss/
